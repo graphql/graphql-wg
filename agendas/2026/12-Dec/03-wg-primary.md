@@ -108,6 +108,7 @@ hold additional secondary meetings later in the month.
 | Dale Seo         | @DaleSeo      | Apollo             | Toronto, ON, CA       |
 | Martin Bonnin    | @martinbonnin | Apollo             | Paris, FR             |
 | Benjie Gillam    | @benjie       | Graphile           | Chandler's Ford, UK   |
+| Jerel Miller     | @jerelmiller  | Apollo             | Windsor, CO           |
 
 ## Agenda
 
@@ -140,3 +141,5 @@ hold additional secondary meetings later in the month.
    - Aim: spreading the word
    - https://caniuse.graphql.now/feature/on-error
    - https://github.com/graphql/graphql-spec/pull/1236
+1. Fragment Arguments (10m, Jerel)
+   - Aim: Determine status
