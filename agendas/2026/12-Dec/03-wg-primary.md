@@ -110,6 +110,7 @@ hold additional secondary meetings later in the month.
 | Benjie Gillam    | @benjie       | Graphile           | Chandler's Ford, UK   |
 | Jerel Miller     | @jerelmiller  | Apollo             | Windsor, CO           |
 | Rob Richard      | @robrichard   | 1stDibs            | New Jersey, US        |
+| Pascal Senn      | @pascalsenn   | ChillICream        | Zurich, CH            |
 
 ## Agenda
 
