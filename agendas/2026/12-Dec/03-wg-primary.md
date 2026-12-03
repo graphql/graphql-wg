@@ -111,6 +111,7 @@ hold additional secondary meetings later in the month.
 | Jerel Miller     | @jerelmiller  | Apollo             | Windsor, CO           |
 | Rob Richard      | @robrichard   | 1stDibs            | New Jersey, US        |
 | Pascal Senn      | @pascalsenn   | ChillICream        | Zurich, CH            |
+| Matt Mahoney     | @mjmahone     | Meta               | New York, NY, US      |
 
 ## Agenda
 
