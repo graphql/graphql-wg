@@ -109,6 +109,7 @@ hold additional secondary meetings later in the month.
 | Martin Bonnin    | @martinbonnin | Apollo             | Paris, FR             |
 | Benjie Gillam    | @benjie       | Graphile           | Chandler's Ford, UK   |
 | Jerel Miller     | @jerelmiller  | Apollo             | Windsor, CO           |
+| Stephen Spalding | @fotoetienne  | Netflix            | Chattanooga, TN, US   |
 | Rob Richard      | @robrichard   | 1stDibs            | New Jersey, US        |
 | Pascal Senn      | @pascalsenn   | ChillICream        | Zurich, CH            |
 
