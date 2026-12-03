@@ -129,6 +129,7 @@ hold additional secondary meetings later in the month.
    - [Nomination form](https://tsc-nomination.graphql.org/)
 1. Reminder: [grants available for key initiatives](https://graphql.org/community/foundation/community-grant/) (1m, Host)
 1. [New WG/Foundation calendar system](https://github.com/graphql/calendar) (3m, Benjie)
+1. [Overhauled, cross-project RFC tracker](https://rfcs.graphql.org/) (5m, Benjie)
 1. Empty input objects: advance to RFC 2 (5m, Dale Seo)
    - Aim: RFC2
    - [Allow empty input object types](https://github.com/graphql/graphql-spec/pull/1249) (graphql-spec#1249)
