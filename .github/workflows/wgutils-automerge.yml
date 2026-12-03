@@ -17,12 +17,18 @@ jobs:
     steps:
       # SECURITY: it's critical we do not check out the source pull request!
       - name: Checkout the main branch
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           ref: main
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: "yarn"
 
       # We need wgutils to be installed
-      - run: yarn install
+      - run: corepack enable
+      - run: yarn install --immutable
 
       - name: Wait for checks to pass
         env:
