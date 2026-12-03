@@ -139,8 +139,8 @@ hold additional secondary meetings later in the month.
    - Aim: feedback
    - https://github.com/graphql/graphql.github.io/pull/2589
 1. `onError: "NULL"` (15m, Martin)
-   - Aim: spreading the word
-   - https://caniuse.graphql.now/feature/on-error
-   - https://github.com/graphql/graphql-spec/pull/1236
+   - Aim: discuss next steps
+   - GraphQL Java PR: https://github.com/graphql-java/graphql-java/pull/4378
+   - GraphQL JS PR: https://github.com/graphql/graphql-js/pull/4842
 1. Fragment Arguments (10m, Jerel)
    - Aim: Determine status
