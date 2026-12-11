@@ -74,7 +74,7 @@ own meetings and report back progress and decisions to GraphQL WG meetings.
 | GraphQL.js        | Last Wed, 17:00am - 18:00am UTC | [Yaacov Rydzinski](https://github.com/yaacovCR)  | [graphql/graphql-js-wg](https://github.com/graphql/graphql-js-wg)                                               |
 | Community         | 2nd Thu, 08:00am - 09:00am PT   | [Uri Goldshtein](https://github.com/urigo)       | [graphql/community-wg](https://github.com/graphql/community-wg)                                                 |
 | GraphQL/OTel      | 4th Thu, 10:00am - 11:00am PT   | [Pascal Senn](https://github.com/pascalsenn)     | [graphql/otel-wg](https://github.com/graphql/otel-wg)                                                           |
-| AI                | 4th Thu, 13:30am - 14:30am ET   | [Kewei Qu](https://github.com/keweiqu)           | [graphql/ai-wg](https://github.com/graphql/ai-wg)                                                               |
+| AI                | 4th Thu, 13:30am - 14:30am ET   | [Pascal Senn](https://github.com/pascalsenn)     | [graphql/ai-wg](https://github.com/graphql/ai-wg)                                                               |
 | Golden Path       | 2nd Thu, 10:30am - 11:30am PT   | [Benjie Gillam](https://github.com/benjie)       | [graphql/golden-path-wg](https://github.com/graphql/golden-path-wg)                                             |
 
 #### Subcommittees on hiatus
@@ -87,7 +87,7 @@ is on hiatus, please raise an issue in the WG repository and mention the host.
 | Subcommittee         | Time                           | Host                                               | Agenda Repo                                                                                                     |
 | -------------------- | ------------------------------ | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
 | Incremental Delivery | 2nd Mon, 10:00am - 11:00am EST | [Rob Richard](https://github.com/robrichard)       | [graphql/defer-stream-wg](https://github.com/graphql/defer-stream-wg) (returned to the main spec WG for review) |
-| Nullability       | Last Wed, 19:00 - 20:00 UTC     | [Alex Reilly](https://github.com/twof)           | [graphql/nullability-wg](https://github.com/graphql/nullability-wg)                                             |
+| Nullability          | Last Wed, 19:00 - 20:00 UTC    | [Alex Reilly](https://github.com/twof)             | [graphql/nullability-wg](https://github.com/graphql/nullability-wg)                                             |
 
 ### Joining a meeting?
 
