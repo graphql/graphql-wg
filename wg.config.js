@@ -16,7 +16,6 @@ const config = {
   attendeesTemplate: `\
 | Name             | GitHub        | Organization       | Location              |
 | :--------------- | :------------ | :----------------- | :-------------------- |
-| Lee Byron (Host) | @leebyron     | GraphQL Foundation | San Francisco, CA, US |
 `,
   agendasFolder: "agendas",
   dateAndTimeLocations:
