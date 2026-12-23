@@ -104,6 +104,7 @@ hold additional secondary meetings later in the month.
 <!-- prettier-ignore -->
 | Name             | GitHub        | Organization       | Location              |
 | :--------------- | :------------ | :----------------- | :-------------------- |
+| Martin Bonnin | martinbonnin | apollo | Paris, FR |
 
 
 ## Agenda
@@ -123,3 +124,14 @@ hold additional secondary meetings later in the month.
 1. **TSC elections**: voting now open (2m, Host)
    - [Election process](https://github.com/graphql/graphql-wg/blob/main/GraphQL-TSC.md#election-process)
 1. Reminder: [grants available for key initiatives](https://graphql.org/community/foundation/community-grant/) (1m, Host)
+1. Clarify escape sequences in non-block strings (5min)
+   - https://github.com/graphql/graphql-spec/pull/1258
+   - Aim: merge
+1. Fix variable usage in four GraphQL examples (2min)
+   - https://github.com/graphql/graphql-spec/pull/1262
+   - Aim: merge
+1. Clarify optional extra arguments and return types in IsValidImplementation (5min)
+   - https://github.com/graphql/graphql-spec/pull/1263
+   - Aim: merge
+1. `onError` request parameter (15min)
+   - Aim: discussion
